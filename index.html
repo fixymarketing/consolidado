@@ -47,9 +47,9 @@ src="https://www.facebook.com/tr?id=925439470114576&ev=PageView&noscript=1"
 <meta property="og:type" content="website"><meta property="og:locale" content="es_AR"><meta property="og:url" content="https://fixy.com.ar/"><meta name="theme-color" content="#008FC3">
 <link rel="icon" type="image/png" href="./img/isologo-azul.png">
 <!-- Estilos: base de marca compartida + componentes propios del home -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<link rel="preload" as="font" type="font/woff2" href="./assets/fonts/DMSans-Regular.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./assets/fonts/Poppins-Bold.woff2" crossorigin>
+<link rel="stylesheet" href="./css/fonts-local.css?v=1">
 <link rel="stylesheet" href="./css/brand.css?v=20260818-2">
 <link rel="stylesheet" href="./css/home.css?v=20260818-1">
 <link rel="stylesheet" href="./css/contact-premium-shared.css?v=3">
@@ -117,7 +117,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <picture>
       <source media="(max-width:700px)" type="image/webp" srcset="img/header1-mobile-560.webp 560w, img/header1-mobile-840.webp 840w, img/header1-mobile-941.webp 852w" sizes="100vw">
       <source type="image/webp" srcset="img/header1-web-900.webp 900w, img/header1-web-1400.webp 1400w, img/header1-web-1672.webp 1672w" sizes="100vw">
-      <img src="img/header1-web-1400.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="async">
+      <img src="img/header1-web-1400.webp" alt="" width="1672" height="941" fetchpriority="high">
     </picture>
   </div>
   <div class="wrap hero-grid">
@@ -774,7 +774,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="#" class="btn btn-wa">WhatsApp</a>
 </div>
 
-<script src="./js/constructor.js?v=13"></script>
+<script src="./js/constructor.js?v=13" defer></script>
 <script src="./js/coverage-maps.js" defer></script>
 <script src="./js/coverage-check.js?v=1" defer></script>
 <script src="./js/metrics.js" defer></script>
