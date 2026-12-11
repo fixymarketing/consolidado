@@ -921,3 +921,37 @@ a.hyp-svc:hover{text-decoration:underline}
      distinto tono. El render ya da el fondo liso donde va el texto. */
   .hero-visual .hero-media::after{display:none}
 }
+
+/* ── Pedido 92: primer pantallazo que dice qué hacemos y para quién ──────
+   Línea de confianza debajo de la bajada (mismos datos que los contadores),
+   botón principal a la agenda y "Seguí tu envío" como enlace chico. */
+.hero.hero-visual .hero-proof{
+  display:inline-block;margin:-12px 0 24px;padding:7px 12px;border-radius:10px;
+  background:rgba(255,255,255,.9);box-shadow:0 2px 10px rgba(0,60,90,.08);
+  font-size:14px;font-weight:500;line-height:1.45;color:var(--ink);
+}
+.hero.hero-visual .hero-proof .star{color:#e0a100}
+@media(max-width:900px){
+  .hero.hero-visual .hero-proof{margin:-8px 0 16px;padding:6px 10px;font-size:12.5px}
+  /* El principal lleva más ancho: es la acción que buscamos. */
+  .hero.hero-visual .cta-row{grid-template-columns:1.6fr 1fr}
+  .hero.hero-visual .cta-big{padding:13px 10px}
+}
+
+/* Encabezado: seguimiento como enlace discreto, misma dirección y evento. */
+.nav .btn-track.track-quiet{
+  background:none;padding:6px 4px;gap:6px;
+  font-size:13px;font-weight:500;color:var(--ink-soft);
+}
+.nav .btn-track.track-quiet::before{width:15px;height:15px}
+.nav .btn-track.track-quiet:hover{background:none;color:var(--blue-d);text-decoration:underline}
+.fixy-track-button.is-quiet{
+  width:auto;height:auto;padding:4px 2px;gap:5px;border-radius:8px;
+  background:transparent;border-color:transparent;box-shadow:none;color:var(--ink-soft);
+}
+.fixy-track-button.is-quiet:hover{background:transparent;box-shadow:none;text-decoration:underline}
+.fixy-track-button.is-quiet svg{width:16px;height:16px}
+.fixy-track-button.is-quiet .fixy-track-label{
+  display:block;max-width:122px;white-space:normal;
+  font-size:11px;font-weight:500;line-height:1.2;text-align:left;
+}
