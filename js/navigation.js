@@ -94,20 +94,24 @@
   });
 
   const servicesCurrent = isSolutions ? ' aria-current="page"' : "";
+  // En la home, el seguimiento pasa a ser un enlace chico (pedido 92): el
+  // primer pantallazo es para quien vende, no para quien espera un paquete.
+  // Misma dirección y mismo evento; el resto de las páginas no cambia.
+  const trackLabel = isHome ? "¿Esperás un paquete? Seguilo acá" : "Seguí tu envío";
   const mobileMarkup = `<div class="fixy-mobile-navigation">
     <header class="fixy-mobile-topbar">
       <a class="fixy-site-logo" href="${homeUrl}" aria-label="Fixy Logística, inicio">
         <img src="${root}img/Logo-Fixy.webp" alt="" width="606" height="188">
       </a>
       <div class="fixy-topbar-actions">
-        <a class="fixy-whatsapp-button fixy-track-button" href="https://argentina.fixylogistica.com/seguimiento"
+        <a class="fixy-whatsapp-button fixy-track-button${isHome ? " is-quiet" : ""}" href="https://argentina.fixylogistica.com/seguimiento"
           data-ev="track_shipment" data-evval="seguimiento" data-cta="topbar_mobile" target="_blank" rel="noopener noreferrer"
-          aria-label="Seguí tu envío" title="Seguí tu envío">
+          aria-label="${trackLabel}" title="${trackLabel}">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 8.5v7a1.5 1.5 0 0 1-.8 1.33l-7 3.72a1.5 1.5 0 0 1-1.4 0l-7-3.72A1.5 1.5 0 0 1 3 15.5v-7a1.5 1.5 0 0 1 .8-1.33l7-3.72a1.5 1.5 0 0 1 1.4 0l7 3.72A1.5 1.5 0 0 1 21 8.5z"/>
             <path d="M3.3 7.6 12 12l8.7-4.4M12 12v8.7"/>
           </svg>
-          <span class="fixy-track-label">Seguí tu envío</span>
+          <span class="fixy-track-label">${trackLabel}</span>
         </a>
         <a class="fixy-whatsapp-button" href="${whatsappUrl}" data-ev="svc_whatsapp" data-cta="floating" target="_blank" rel="noopener noreferrer"
           aria-label="Hablar con Fixy por WhatsApp" title="Hablar con Fixy por WhatsApp">
