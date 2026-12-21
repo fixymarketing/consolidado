@@ -2,6 +2,9 @@
 <html lang="es-AR">
 <head>
 <meta charset="UTF-8">
+<!-- El viewport va ANTES de las precargas: si no, el navegador del celular evalúa
+     media="(min-width:701px)" con su ancho inicial de 980 px y baja también la foto de escritorio. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- LCP: la foto del hero se pide primero (mismo srcset/media que el <picture>, no se descarga dos veces) -->
 <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width:700px)" imagesrcset="img/header1-mobile-560.webp 560w, img/header1-mobile-840.webp 840w, img/header1-mobile-941.webp 852w" imagesizes="100vw">
 <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width:701px)" imagesrcset="img/header1-web-900.webp 900w, img/header1-web-1400.webp 1400w, img/header1-web-1672.webp 1672w" imagesizes="100vw">
@@ -41,7 +44,6 @@ src="https://www.facebook.com/tr?id=925439470114576&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logística para e-commerce en Argentina | Fixy</title>
 <meta name="description" content="Logística para e-commerce en Argentina: fulfillment, envíos same day y next day, puntos de retiro, cobro contraentrega y envíos a todo el país.">
 <link rel="canonical" href="https://fixy.com.ar/">
@@ -118,7 +120,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="contenido" tabindex="-1" class="hero hero-visual" style="border-top:0">
   <div class="hero-media" aria-hidden="true">
     <picture>
-      <source media="(max-width:700px)" type="image/webp" srcset="img/header1-mobile-560.webp 560w, img/header1-mobile-840.webp 840w, img/header1-mobile-941.webp 852w" sizes="100vw">
+      <source media="(max-width:700px)" type="image/webp" srcset="img/header1-mobile-560.webp 560w, img/header1-mobile-840.webp 840w, img/header1-mobile-941.webp 852w" sizes="100vw" width="840" height="1820">
       <source type="image/webp" srcset="img/header1-web-900.webp 900w, img/header1-web-1400.webp 1400w, img/header1-web-1672.webp 1672w" sizes="100vw">
       <img src="img/header1-web-1400.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="sync">
     </picture>
