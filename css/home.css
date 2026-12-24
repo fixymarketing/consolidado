@@ -237,6 +237,16 @@
 /* --- CÓMO COTIZAMOS (3 pasos) --- */
 .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 @media(max-width:900px){.steps3{grid-template-columns:1fr}}
+.cotizamos-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:28px}
+.cotizamos-cta p{margin:0;color:var(--ink-soft);font-size:14.5px;line-height:1.45}
+@media(max-width:900px){
+  /* Pasos sin bajada: el título queda centrado con su número */
+  #cotizamos .steps3 .stp,#cotizamos .steps3 .stp:last-child{padding:16px}
+  #cotizamos .steps3 .stp h4{grid-row:1 / span 2;align-self:center;margin:0}
+}
+@media(max-width:700px){
+  .cotizamos-cta{flex-direction:column;align-items:stretch;margin-top:20px;text-align:center}
+}
 @media(max-width:700px){
   #cotizamos{padding:64px 0;background:linear-gradient(180deg,#f6f9fa 0%,var(--paper) 100%)}
   #cotizamos .sec-head{margin-bottom:44px}
