@@ -680,3 +680,37 @@
     transition-duration: .01ms !important;
   }
 }
+
+/* Hero SEO: el h1 es la etiqueta chica (se ve como antes) y la frase grande es un <p> con el estilo que tenía el h1 */
+.next-day-page .hero h1.nd-hero-h1 {
+  max-width: none;
+  margin: 0 0 14px;
+  color: var(--app-yellow);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.55;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.next-day-page .hero .nd-hero-title {
+  max-width: 780px;
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: clamp(42px, 5.7vw, 78px);
+  font-weight: 700;
+  line-height: 1.01;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.next-day-page .hero .nd-hero-title .hl { color: #fff; }
+@media (max-width: 900px) {
+  .next-day-page .hero .nd-hero-title { font-size: clamp(42px, 12vw, 64px); }
+}
+@media (max-width: 700px) {
+  .next-day-page .hero .nd-hero-title { font-size: clamp(40px, 12vw, 58px); }
+}
+@media (max-width: 380px) {
+  .next-day-page .hero .nd-hero-title { font-size: clamp(38px, 12.5vw, 48px); }
+}
