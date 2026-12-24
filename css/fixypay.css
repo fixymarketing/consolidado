@@ -775,7 +775,7 @@ body.fixypay-page #contacto .wrap::before{
   line-height: 1.55;
   letter-spacing: .14em;
   text-transform: uppercase;
-  text-wrap: wrap;
+  text-wrap: balance;
 }
 .fixypay-page .hero .pay-hero-title {
   max-width: 780px;
