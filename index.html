@@ -56,7 +56,7 @@ src="https://www.facebook.com/tr?id=925439470114576&ev=PageView&noscript=1"
 <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/Poppins-Bold.woff2" crossorigin>
 <link rel="stylesheet" href="./css/fonts-local.css?v=1">
 <link rel="stylesheet" href="./css/brand.css?v=20260818-2">
-<link rel="stylesheet" href="./css/home.css?v=20261211-92">
+<link rel="stylesheet" href="./css/home.css?v=20261224-117">
 <link rel="stylesheet" href="./css/contact-premium-shared.css?v=3">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","LocalBusiness"],"@id":"https://fixy.com.ar/#org","name":"Fixy","alternateName":["Fixy Logística","Fixy Logistica"],"legalName":"RENATA ARG SRL","url":"https://fixy.com.ar/","logo":"https://fixy.com.ar/assets/img/fixy-logo-512.png","image":"https://fixy.com.ar/assets/img/fixy-logo-512.png","slogan":"Enviamos soluciones.","description":"Operador logístico argentino especializado en e-commerce: fulfillment, última milla, Same Day, Next Day, Mercado Libre Flex, Pick Up, envíos a todo el país y logística inversa, con cobro contraentrega en efectivo y QR (FixyPay) y tecnología propia de integración (API REST, webhooks, tracking y stock por SKU).","telephone":"+54 9 11 2542-6386","email":"ventas@fixy.com.ar","address":{"@type":"PostalAddress","streetAddress":"Fernández 1957","addressLocality":"Parque Avellaneda, CABA","addressCountry":"AR"},"areaServed":[{"@type":"Country","name":"Argentina"},{"@type":"Country","name":"Paraguay"}],"knowsAbout":["Logística para e-commerce","Fulfillment","Última milla","Cobro contraentrega (cash on delivery)","Logística inversa y devoluciones","Integración con plataformas de e-commerce","Mercado Libre Flex","API logística"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+54 9 11 2542-6386","email":"ventas@fixy.com.ar","areaServed":["AR","PY"],"availableLanguage":["es","en"]}],"memberOf":[{"@type":"Organization","name":"Cámara Argentina de Comercio Electrónico (CACE)","url":"https://cace.org.ar/"},{"@type":"Organization","name":"Cámara Paraguaya de Comercio Electrónico (CAPACE)","url":"https://capace.org.py/"},{"@type":"Organization","name":"ARLOG — Asociación Argentina de Logística Empresaria","url":"https://www.arlog.org/"}],"sameAs":["https://www.instagram.com/fixylogistica/","https://www.facebook.com/FIXYLOGISTICA/","https://www.linkedin.com/company/fixylogistica/","https://cace.org.ar/products/fixy-logistica","https://capace.org.py/socios-proveedores/","https://www.tiendanube.com/tienda-aplicaciones-nube/fixy-logistica-urbana"],"subjectOf":[{"@type":"Article","name":"Caso Fixy — cobro QR integrado a la operación logística","url":"https://www.wibond.co/caso-fixy","publisher":{"@type":"Organization","name":"Wibond"}}],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"FixyFull — Fulfillment","url":"https://fixy.com.ar/servicios/fixyfull/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"FixyPay — Cobro contraentrega en efectivo y QR","url":"https://fixy.com.ar/servicios/fixypay/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Same Day","url":"https://fixy.com.ar/servicios/same-day/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Next Day","url":"https://fixy.com.ar/servicios/next-day/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mercado Libre Flex","url":"https://fixy.com.ar/servicios/flex/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Envíos al interior","url":"https://fixy.com.ar/servicios/interior/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"FixyPoints — Pick Up / Drop Off","url":"https://fixy.com.ar/servicios/fixypoints/"}}],"foundingDate":"2020-03","foundingLocation":{"@type":"Place","name":"Buenos Aires, Argentina"},"founder":{"@type":"Person","name":"Maximiliano Saavedra","jobTitle":"Fundador y CEO"},"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Operador postal registrado ante ENACOM (Ley 20.216)","credentialCategory":"Registro oficial"}]},{"@type":"WebSite","@id":"https://fixy.com.ar/#site","url":"https://fixy.com.ar/","name":"Fixy","publisher":{"@id":"https://fixy.com.ar/#org"},"inLanguage":"es-AR"}]}</script>
 <script type="application/ld+json">
@@ -191,6 +191,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
      ECOSISTEMA DE SOLUCIONES
      ============================================================ -->
 <section id="soluciones" style="background:var(--paper)">
+  <!-- La sección #mapa se retiró: los enlaces viejos a ese ancla caen acá -->
+  <span id="mapa"></span>
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Ecosistema de soluciones</div>
@@ -210,76 +212,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============================================================
-     ORIENTACIÓN — 4 escenarios + frases de dolor
+     ORIENTACIÓN — la situación de la visita lleva al servicio que corresponde
      ============================================================ -->
 <section id="orientacion">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">¿Dónde estás hoy?</div>
       <h2>La mayoría llega a Fixy en una de estas situaciones.</h2>
-      <p>Tocá la que más se parece a la tuya y te llevamos al punto de partida. No necesitás saber qué servicio te conviene: eso lo diseñamos juntos.</p>
+      <p>Tocá la tuya y te llevamos al servicio que corresponde.</p>
     </div>
-    <div class="grid-4">
-      <div class="card esc" onclick="pickScenario('crece')" data-ev="scenario_select" data-evval="crece"><div class="tag">Escenario</div><h3>Estás creciendo</h3><p>Empezaste chico y el crecimiento ya te complica la logística. Necesitás profesionalizar.</p></div>
-      <div class="card esc" onclick="pickScenario('frustrado')" data-ev="scenario_select" data-evval="frustrado"><div class="tag">Escenario</div><h3>Frustrado con tu operador</h3><p>Demoras, reclamos, poco seguimiento. No querés cambiar de proveedor: querés dejar de convivir con eso.</p></div>
-      <div class="card esc" onclick="pickScenario('inicia')" data-ev="scenario_select" data-evval="inicia"><div class="tag">Escenario</div><h3>Iniciás tu e-commerce</h3><p>Todavía sin operación consolidada. Buscás acompañamiento y seguridad para empezar bien.</p></div>
-      <div class="card esc" onclick="pickScenario('redisena')" data-ev="scenario_select" data-evval="redisena"><div class="tag">Escenario</div><h3>Rediseñás tu operación</h3><p>No hay problema urgente, pero llegaste a un punto que pide algo más escalable.</p></div>
-    </div>
-    <a href="./operar-en-argentina/" class="card esc" data-ev="scenario_exterior" style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:16px;background:var(--blue);border-color:var(--blue);color:#fff;text-decoration:none">
-      <div><div class="tag" style="color:var(--yellow)">Otro recorrido</div><h3 style="color:#fff;margin:8px 0 6px">Sos una marca del exterior</h3><p style="color:#d5eefa">Querés vender en Argentina sin abrir una operación local desde cero. Te armamos la operación completa, en el país.</p></div>
-      <span class="btn btn-yellow" style="white-space:nowrap">Operá en Argentina →</span>
-    </a>
-    <div style="margin-top:36px">
-      <div class="eyebrow">¿Te suena alguna?</div>
-      <p class="muted" style="margin:0 0 14px;font-size:15px">Frases que escuchamos todos los días. Tocá la tuya y te mostramos por dónde empezar.</p>
-      <div class="painchips">
-        <span class="chip" onclick="pickPain('stock')">"Todo pasa por una sola persona."</span>
-        <span class="chip" onclick="pickPain('stock')">"Cuando vendemos mucho, se desordena todo."</span>
-        <span class="chip" onclick="pickPain('hoy')">"Tenemos cada vez más reclamos por demoras."</span>
-        <span class="chip" onclick="pickPain('todo')">"No sabemos dónde están los pedidos."</span>
-        <span class="chip" onclick="pickPain('puntos')">"El cliente nunca está para recibir."</span>
-        <span class="chip" onclick="pickPain('cobro')">"Cobrar al entregar es un lío."</span>
-        <span class="chip" onclick="pickPain('interior')">"Queremos vender a todo el país."</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     MAPA 360° de la operación
-     ============================================================ -->
-<section id="mapa" style="background:var(--paper)">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Mapa 360° de la operación</div>
-      <h2>Una venta atraviesa decisiones conectadas.</h2>
-      <p>La última milla es solo una parte. A veces el problema de una etapa nace en otra: mirá cada una.</p>
-    </div>
-    <ol class="map-rail">
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">01</span><span class="map-title">Stock</span></summary><p class="map-q">¿Está disponible o solo existe físicamente?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">02</span><span class="map-title">Pedido</span></summary><p class="map-q">¿La información llega completa?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">03</span><span class="map-title">Preparación</span></summary><p class="map-q">¿Cuánto depende de decisiones manuales?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">04</span><span class="map-title">Promesa</span></summary><p class="map-q">¿Coincide con lo que la operación sostiene?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">05</span><span class="map-title">Modalidad</span></summary><p class="map-q">¿Hoy, mañana, punto o interior?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">06</span><span class="map-title">Distribución</span></summary><p class="map-q">¿Se organiza o se coordina pedido por pedido?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">07</span><span class="map-title">Entrega/retiro</span></summary><p class="map-q">¿El comprador puede recibir?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">08</span><span class="map-title">Cobro</span></summary><p class="map-q">¿Se paga antes o al entregar?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">09</span><span class="map-title">Evidencia</span></summary><p class="map-q">¿El estado queda disponible o hay que preguntar?</p></details></li>
-      <li class="map-node"><details class="map-acc"><summary><span class="map-dot">10</span><span class="map-title">Cierre</span></summary><p class="map-q">¿Terminó o vuelve a abrirse mañana?</p></details></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============================================================
-     DIFERENCIA FIXY
-     ============================================================ -->
-<section>
-  <div class="wrap">
-    <div class="sec-head" style="max-width:840px">
-      <div class="eyebrow">Diferencia Fixy</div>
-      <h2>No empezamos por el servicio. Empezamos por la operación.</h2>
-      <p>Somos la logística con tecnología propia que nació en Argentina para conectar tu e-commerce con velocidad, innovación y confianza. Analizamos cómo vendés, qué prometés, cómo preparás, qué volumen manejás, dónde entregás y cómo cobrás. <strong style="color:var(--ink)">Fixy conecta decisiones, no solo servicios.</strong></p>
-    </div>
+    <ul class="situaciones">
+      <li><a href="./servicios/fixyfull/" data-ev="scenario_select" data-evval="crece">Estoy creciendo</a></li>
+      <li><a href="./servicios/next-day/" data-ev="scenario_select" data-evval="frustrado">Mi operador me falla</a></li>
+      <li><a href="./servicios/next-day/" data-ev="scenario_select" data-evval="inicia">Recién empiezo</a></li>
+      <li><a href="./tecnologia/" data-ev="scenario_select" data-evval="redisena">Rediseño mi operación</a></li>
+      <li><a href="./operar-en-argentina/" data-ev="scenario_exterior">Soy una marca del exterior</a></li>
+    </ul>
   </div>
 </section>
 
@@ -340,7 +288,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============================================================
-     CONSTRUCTOR DE OPERACIÓN — conversión primaria
+     MARCAS DEL EXTERIOR
      ============================================================ -->
 <section id="marcas-exterior" class="market-entry-section">
   <div class="wrap">
@@ -352,84 +300,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <a href="./operar-en-argentina/" class="btn btn-yellow" data-ev="home_market_entry">Operá en Argentina →</a>
     </div>
-  </div>
-</section>
-
-<section id="constructor">
-  <div class="wrap">
-    <div class="sec-head cons-head">
-      <div class="eyebrow">Constructor de operación</div>
-      <h2>Armá el punto de partida de tu operación.</h2>
-      <p>Elegí tres datos y armamos una primera hipótesis para tu operación. Sin cotizar: primero entendemos el caso.</p>
-    </div>
-
-    <!-- ===== DESKTOP: las tres preguntas visibles al mismo tiempo ===== -->
-    <div class="builder builder-desktop">
-      <div class="cons-cols">
-        <div class="cons-step">
-          <div class="cons-step-head"><span class="cons-num">1</span><h3>¿En qué situación estás?</h3></div>
-          <p class="cons-help">Elegí una opción.</p>
-          <div class="chips" data-group="esc" data-single="true" data-help="Elegí una opción.">
-            <button type="button" class="chip" data-v="crece" aria-pressed="false">Estoy creciendo</button>
-            <button type="button" class="chip" data-v="frustrado" aria-pressed="false">Frustrado con mi operador</button>
-            <button type="button" class="chip" data-v="inicia" aria-pressed="false">Iniciando mi e-commerce</button>
-            <button type="button" class="chip" data-v="redisena" aria-pressed="false">Rediseñando la operación</button>
-            <button type="button" class="chip" data-v="exterior" aria-pressed="false">Soy una marca del exterior</button>
-          </div>
-        </div>
-
-        <div class="cons-step">
-          <div class="cons-step-head"><span class="cons-num">2</span><h3>¿Qué necesitás resolver?</h3></div>
-          <p class="cons-help">Podés elegir más de una opción.</p>
-          <div class="chips" data-group="fric" data-help="Podés elegir más de una opción.">
-            <button type="button" class="chip" data-v="stock" aria-pressed="false">Stock / preparación</button>
-            <button type="button" class="chip" data-v="hoy" aria-pressed="false">Entregar hoy</button>
-            <button type="button" class="chip" data-v="manana" aria-pressed="false">Entregar mañana</button>
-            <button type="button" class="chip" data-v="flex" aria-pressed="false">Flex</button>
-            <button type="button" class="chip" data-v="puntos" aria-pressed="false">Puntos de retiro</button>
-            <button type="button" class="chip" data-v="cobro" aria-pressed="false">Cobro contraentrega</button>
-            <button type="button" class="chip" data-v="interior" aria-pressed="false">Envíos al interior</button>
-            <button type="button" class="chip" data-v="todo" aria-pressed="false">Todo el flujo</button>
-          </div>
-          <p class="cons-msg" role="alert" hidden>Elegí al menos una opción para construir tu hipótesis.</p>
-        </div>
-
-        <div class="cons-step">
-          <div class="cons-step-head"><span class="cons-num">3</span><h3>¿Dónde operás?</h3></div>
-          <p class="cons-help">Elegí la zona principal.</p>
-          <div class="chips" data-group="zona" data-single="true" data-help="Elegí la zona principal.">
-            <button type="button" class="chip" data-v="caba" aria-pressed="false">CABA</button>
-            <button type="button" class="chip" data-v="gba" aria-pressed="false">GBA</button>
-            <button type="button" class="chip" data-v="amba" aria-pressed="false">AMBA</button>
-            <button type="button" class="chip" data-v="interior" aria-pressed="false">Interior / Nacional</button>
-            <button type="button" class="chip" data-v="def" aria-pressed="false">A definir</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="builder-actions">
-        <span class="cons-progress-note" data-cons-progress><b>0</b> de 3 datos</span>
-        <div class="builder-actions-btns">
-          <button type="button" class="cons-reset" onclick="resetB()">Empezar de nuevo</button>
-          <button type="button" class="btn btn-primary" onclick="build()" data-ev="constructor_build">Construir hipótesis →</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== MOBILE: wizard tipo app (contenido generado por JS) ===== -->
-    <div class="wiz-wrap" data-wiz></div>
-
-    <!-- ===== RESULTADO (compartido desktop + mobile) ===== -->
-    <div id="hyp">
-      <div class="hyp-card">
-        <span class="hyp-badge">Tu punto de partida</span>
-        <div class="eyebrow" style="margin:6px 0 2px">Tu hipótesis de operación</div>
-        <div id="hyp-body"></div>
-        <div id="hyp-next"></div>
-      </div>
-    </div>
-    <div class="wiz-result-actions"><button type="button" class="btn btn-ghost" onclick="resetB()">↻ Empezar de nuevo</button></div>
-
   </div>
 </section>
 
@@ -637,6 +507,87 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <details><summary>¿Puedo combinar varios servicios?</summary><p>Sí, cuando las etapas lo requieren. Por ejemplo, Same Day o Flex operan sobre FixyFull, y FixyPay se conecta al cobro contraentrega.</p></details>
       <details><summary>¿Pueden operar marcas del exterior?</summary><p>Sí. Somos tu operación local en Argentina: fulfillment, entrega, cobro contraentrega y devoluciones. Empezamos una vez que tu mercadería está nacionalizada en el país; no hacemos importación ni aduana. <a href="./operar-en-argentina/">Ver cómo entra tu marca →</a></p></details>
     </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONSTRUCTOR DE OPERACIÓN — alternativa al formulario de contacto
+     ============================================================ -->
+<section id="constructor">
+  <div class="wrap">
+    <div class="sec-head cons-head">
+      <div class="eyebrow">Constructor de operación</div>
+      <h2>Armá el punto de partida de tu operación.</h2>
+      <p>¿Todavía no querés completar el formulario? Elegí tres datos y armamos una primera hipótesis para tu operación. Sin cotizar: primero entendemos el caso.</p>
+    </div>
+
+    <!-- ===== DESKTOP: las tres preguntas visibles al mismo tiempo ===== -->
+    <div class="builder builder-desktop">
+      <div class="cons-cols">
+        <div class="cons-step">
+          <div class="cons-step-head"><span class="cons-num">1</span><h3>¿En qué situación estás?</h3></div>
+          <p class="cons-help">Elegí una opción.</p>
+          <div class="chips" data-group="esc" data-single="true" data-help="Elegí una opción.">
+            <button type="button" class="chip" data-v="crece" aria-pressed="false">Estoy creciendo</button>
+            <button type="button" class="chip" data-v="frustrado" aria-pressed="false">Frustrado con mi operador</button>
+            <button type="button" class="chip" data-v="inicia" aria-pressed="false">Iniciando mi e-commerce</button>
+            <button type="button" class="chip" data-v="redisena" aria-pressed="false">Rediseñando la operación</button>
+            <button type="button" class="chip" data-v="exterior" aria-pressed="false">Soy una marca del exterior</button>
+          </div>
+        </div>
+
+        <div class="cons-step">
+          <div class="cons-step-head"><span class="cons-num">2</span><h3>¿Qué necesitás resolver?</h3></div>
+          <p class="cons-help">Podés elegir más de una opción.</p>
+          <div class="chips" data-group="fric" data-help="Podés elegir más de una opción.">
+            <button type="button" class="chip" data-v="stock" aria-pressed="false">Stock / preparación</button>
+            <button type="button" class="chip" data-v="hoy" aria-pressed="false">Entregar hoy</button>
+            <button type="button" class="chip" data-v="manana" aria-pressed="false">Entregar mañana</button>
+            <button type="button" class="chip" data-v="flex" aria-pressed="false">Flex</button>
+            <button type="button" class="chip" data-v="puntos" aria-pressed="false">Puntos de retiro</button>
+            <button type="button" class="chip" data-v="cobro" aria-pressed="false">Cobro contraentrega</button>
+            <button type="button" class="chip" data-v="interior" aria-pressed="false">Envíos al interior</button>
+            <button type="button" class="chip" data-v="todo" aria-pressed="false">Todo el flujo</button>
+          </div>
+          <p class="cons-msg" role="alert" hidden>Elegí al menos una opción para construir tu hipótesis.</p>
+        </div>
+
+        <div class="cons-step">
+          <div class="cons-step-head"><span class="cons-num">3</span><h3>¿Dónde operás?</h3></div>
+          <p class="cons-help">Elegí la zona principal.</p>
+          <div class="chips" data-group="zona" data-single="true" data-help="Elegí la zona principal.">
+            <button type="button" class="chip" data-v="caba" aria-pressed="false">CABA</button>
+            <button type="button" class="chip" data-v="gba" aria-pressed="false">GBA</button>
+            <button type="button" class="chip" data-v="amba" aria-pressed="false">AMBA</button>
+            <button type="button" class="chip" data-v="interior" aria-pressed="false">Interior / Nacional</button>
+            <button type="button" class="chip" data-v="def" aria-pressed="false">A definir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="builder-actions">
+        <span class="cons-progress-note" data-cons-progress><b>0</b> de 3 datos</span>
+        <div class="builder-actions-btns">
+          <button type="button" class="cons-reset" onclick="resetB()">Empezar de nuevo</button>
+          <button type="button" class="btn btn-primary" onclick="build()" data-ev="constructor_build">Construir hipótesis →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== MOBILE: wizard tipo app (contenido generado por JS) ===== -->
+    <div class="wiz-wrap" data-wiz></div>
+
+    <!-- ===== RESULTADO (compartido desktop + mobile) ===== -->
+    <div id="hyp">
+      <div class="hyp-card">
+        <span class="hyp-badge">Tu punto de partida</span>
+        <div class="eyebrow" style="margin:6px 0 2px">Tu hipótesis de operación</div>
+        <div id="hyp-body"></div>
+        <div id="hyp-next"></div>
+      </div>
+    </div>
+    <div class="wiz-result-actions"><button type="button" class="btn btn-ghost" onclick="resetB()">↻ Empezar de nuevo</button></div>
+
   </div>
 </section>
 
