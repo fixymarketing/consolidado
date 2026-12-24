@@ -5,8 +5,8 @@
 <!-- El viewport va ANTES de las precargas: si no, el navegador del celular evalúa
      media="(min-width:701px)" con su ancho inicial de 980 px y baja también la foto de escritorio. -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- LCP: la foto del hero se pide primero (mismo srcset/media que el <picture>, no se descarga dos veces) -->
-<link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width:700px)" imagesrcset="img/header1-mobile-560.webp 560w, img/header1-mobile-840.webp 840w, img/header1-mobile-941.webp 852w" imagesizes="100vw">
+<!-- LCP: la foto del hero se pide primero (mismos archivos/media que el <picture>, no se descarga dos veces) -->
+<link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(max-width:700px)" href="img/header1-mobile-852.avif">
 <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width:701px)" imagesrcset="img/header1-web-900.webp 900w, img/header1-web-1400.webp 1400w, img/header1-web-1672.webp 1672w" imagesizes="100vw">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -122,6 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="contenido" tabindex="-1" class="hero hero-visual" style="border-top:0">
   <div class="hero-media" aria-hidden="true">
     <picture>
+      <source media="(max-width:700px)" type="image/avif" srcset="img/header1-mobile-852.avif" width="852" height="1846">
       <source media="(max-width:700px)" type="image/webp" srcset="img/header1-mobile-560.webp 560w, img/header1-mobile-840.webp 840w, img/header1-mobile-941.webp 852w" sizes="100vw" width="840" height="1820">
       <source type="image/webp" srcset="img/header1-web-900.webp 900w, img/header1-web-1400.webp 1400w, img/header1-web-1672.webp 1672w" sizes="100vw">
       <img src="img/header1-web-1400.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="sync">
