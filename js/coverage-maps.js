@@ -23,5 +23,19 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
     select(tabs.find((tab) => tab.getAttribute("aria-selected") === "true")?.dataset.mapTab || "regional");
+
+    /* El mapa tiene animaciones sin fin (CSS y SVG). Mientras no está en pantalla se
+       pausan para no ocupar el procesador del celular. Sin IntersectionObserver sigue
+       animándose siempre, como antes. */
+    if (!("IntersectionObserver" in window)) return;
+    const svgs = [...showcase.querySelectorAll("svg")];
+    const setOffscreen = (offscreen) => {
+      showcase.classList.toggle("is-offscreen", offscreen);
+      svgs.forEach((svg) => (offscreen ? svg.pauseAnimations() : svg.unpauseAnimations()));
+    };
+    setOffscreen(true);
+    new IntersectionObserver((entries) => {
+      setOffscreen(!entries[entries.length - 1].isIntersecting);
+    }, { rootMargin: "100px 0px" }).observe(showcase);
   });
 });

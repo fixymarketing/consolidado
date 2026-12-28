@@ -459,6 +459,10 @@ a.hyp-svc:hover{text-decoration:underline}
 .fixy-coverage-map .leyenda div{display:flex;align-items:center;gap:6px}.fixy-coverage-map .leyenda i{width:10px;height:10px;border-radius:3px;font-style:normal}
 .fixy-coverage-map--ar .ar-svg{width:auto;height:100%;max-height:430px;max-width:min(92%,330px)}.fixy-coverage-map--ar .ar-p{fill:#008fc3;transition:fill .16s ease,filter .16s ease}.fixy-coverage-map--ar .ar-p:hover{fill:#fbbe37!important;filter:drop-shadow(0 0 10px rgba(251,190,55,.5));transform:none!important}
 @keyframes fixyCoveragePop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}@keyframes fixyCoveragePulse{50%{filter:drop-shadow(0 0 14px rgba(102,215,221,.52))}}@keyframes fixyCoverageFade{to{opacity:1}}@keyframes fixyCoverageDash{to{stroke-dashoffset:-112}}
+/* Fuera de pantalla se pausan sólo los movimientos sin fin del mapa (la clase la pone
+   js/coverage-maps.js). La entrada corre al cargar, así el mapa ya está armado al llegar. */
+.coverage-map-showcase.is-offscreen .ruta path{animation-play-state:paused}
+.coverage-map-showcase.is-offscreen .caba{animation-play-state:running,paused}
 @media(max-width:900px){.coverage-content-grid{grid-template-columns:1fr}.coverage-copy-form{align-self:start}}
 @media(max-width:700px){.fixy-coverage-map__canvas{min-height:390px;padding-inline:8px}.coverage-map-tabs button{font-size:.7rem}.fixy-coverage-map .leyenda{position:static;margin:8px}.fixy-coverage-map svg{max-height:390px}}
 
