@@ -234,6 +234,21 @@
   body.route-home .market-entry-card .btn{width:100%}
 }
 
+/* Servicios en celular: tarjeta compacta. Nombre y enlace en la misma fila,
+   descripción y requisito debajo. En pantallas de más de 700px no cambia nada. */
+@media(max-width:700px){
+  #soluciones .grid-3{gap:8px}
+  #soluciones .grid-3>.sol{display:flex;flex-wrap:wrap;align-items:center;column-gap:10px;min-height:0;padding:8px 14px 12px}
+  #soluciones .sol .tag{display:none}
+  #soluciones .sol h3{flex:1 1 0;min-width:0;margin:0;font-size:17px;line-height:1.25}
+  #soluciones .sol>a{order:1;flex:0 0 auto;margin:0;font-size:13px}
+  #soluciones .sol p{order:2;flex:0 0 100%;margin:0;font-size:13.5px;line-height:1.45}
+  #soluciones .sol .dep{order:3;flex:0 0 100%;margin:4px 0 0}
+  /* Contact Center no tiene enlace: compensa el aire que da la fila del enlace */
+  #soluciones .grid-3>.sol:last-child{padding-top:16px}
+  #soluciones .sol:last-child p{margin-top:6px}
+}
+
 /* --- CÓMO COTIZAMOS (3 pasos) --- */
 .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 @media(max-width:900px){.steps3{grid-template-columns:1fr}}
