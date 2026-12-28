@@ -1,3 +1,17 @@
+/* Tipografías: copia exacta de css/fonts-local.css (lo siguen usando las demás páginas).
+   Van acá para que la home pida un archivo menos antes de pintar. Si cambia uno, cambiar el otro. */
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400;font-display:swap;src:url("../assets/fonts/DMSans-Regular.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:500;font-display:swap;src:url("../assets/fonts/DMSans-Medium.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:600;font-display:swap;src:url("../assets/fonts/DMSans-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../assets/fonts/DMSans-Bold.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:800;font-display:swap;src:url("../assets/fonts/DMSans-ExtraBold.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../assets/fonts/Poppins-Regular.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("../assets/fonts/Poppins-Medium.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../assets/fonts/Poppins-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:700;font-display:swap;src:url("../assets/fonts/Poppins-Bold.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:800;font-display:swap;src:url("../assets/fonts/Poppins-ExtraBold.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:900;font-display:swap;src:url("../assets/fonts/Poppins-Black.woff2") format("woff2")}
+
 /* ============================================================
    Fixy — Estilos específicos del HOME (index.html)
    Depende de css/brand.css (tokens, base, botones, nav, grids,
